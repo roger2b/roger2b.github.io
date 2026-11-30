@@ -16,7 +16,9 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04 (Oct 2026), where ruby/setup-ruby has no Ruby 3.3.5 build.
+    # To move on, set ruby-version to "3.3" and check that the native gems still compile there.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
