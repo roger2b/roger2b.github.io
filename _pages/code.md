@@ -5,7 +5,7 @@ title: Code
 description: Public research codes on GitHub (github.com/roger2b).
 keywords: software GitHub Python JAX Mathematica EFTofLSS covariance likelihood
 nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 **[EFTofLSS_nu](https://github.com/roger2b/EFTofLSS_nu)** — Mathematica notebooks for the tree-level bispectrum of large-scale structure with massive neutrinos, from [de Belsunce & Senatore (2019)](https://arxiv.org/abs/1804.06849).

@@ -5,7 +5,7 @@ title: Publications
 description: All papers in reverse chronological order, generated from INSPIRE-HEP records.
 keywords: papers preprints arXiv INSPIRE cosmology Lyman-alpha forest CMB DESI Planck
 nav: true
-nav_order: 2
+nav_order: 3
 ---
 
 {% assign cs = site.data.citation_summary %}

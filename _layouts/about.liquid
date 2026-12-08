@@ -11,7 +11,12 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    <p class="desc">
+      {% if page.headline %}
+        <strong>{{ page.headline | markdownify | remove: '<p>' | remove: '</p>' | strip }}</strong><br>
+      {% endif %}
+      {{ page.subtitle }}
+    </p>
   </header>
 
   <article>

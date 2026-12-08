@@ -266,6 +266,59 @@ ul.task-list input[type="checkbox"] {
   border-radius: 8px;
 }
 
+/* rbelsunce.github.io: open-position box on the Group page and the summary table of a job advertisement */
+.position-card.card.hoverable {
+  border-left: 4px solid var(--global-theme-color);
+  border-radius: 8px;
+
+  .position-card-label {
+    margin-bottom: 0.4rem;
+    color: var(--global-theme-color);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .card-text {
+    color: var(--global-text-color-light);
+  }
+
+  .position-card-more {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+}
+
+table.job-summary {
+  color: var(--global-text-color);
+
+  th {
+    width: 16rem;
+    padding-left: 0;
+    font-weight: 600;
+  }
+
+  /* phones: label above value instead of two squeezed columns */
+  @media (max-width: 575.98px) {
+    th,
+    td {
+      display: block;
+      width: auto;
+      padding-left: 0;
+    }
+
+    th {
+      padding-bottom: 0;
+    }
+
+    td {
+      padding-top: 0;
+      padding-bottom: 0.6rem;
+    }
+  }
+}
+
 /* rbelsunce.github.io: smaller, centred profile photo on phones (must come after the stock .profile rules) */
 @media (max-width: 575.98px) {
   .profile.float-right,

@@ -18,7 +18,8 @@ bundle exec jekyll serve --livereload
 | What | File |
 |---|---|
 | Site settings, name, feature flags | `_config.yml` |
-| Home page text | `_pages/about.md` (the four cards live in `_layouts/about.liquid`) |
+| Home page text | `_pages/about.md` (`headline:` is the bold line under the name, `subtitle:` the line below it; the four cards live in `_layouts/about.liquid`) |
+| Group page and open positions | `_pages/group.md` (one box per open position); each box links to a full advertisement such as `_pages/postdoc-2027.md` |
 | Research highlights | `_pages/research.md`; figures in `assets/img/research/` |
 | Publications | `_bibliography/papers.bib` and `_data/citation_summary.yml` — **generated**, never hand-edit; see below |
 | In the Media (home page) | `_data/media.yml` |
@@ -32,6 +33,7 @@ bundle exec jekyll serve --livereload
 
 - **Home page "Recent publications"**: shows the five newest entries automatically (`_includes/selected_papers.liquid`). To show a hand-picked set instead, change it to `{% bibliography --group_by none --query @*[selected=true]* %}` and edit the `selected:` list in `scripts/pubs_config.yaml`.
 - **Hide a paper or fix a title / author spelling**: `exclude:`, `title_overrides:` or `author_name_fixes:` in `scripts/pubs_config.yaml`, then regenerate.
+- **Close or add a position**: when a position is filled, delete its box (the `<a class="card …">…</a>` block) from `_pages/group.md` and delete the advertisement page. For a new one, copy `_pages/postdoc-2027.md` under a new name and `permalink`, then copy the box and point its `href` at that permalink. The start date and deadline appear in both files.
 - **Swap a research figure**: replace the PNG in `assets/img/research/` and, if needed, the `alt` text in `_pages/research.md`.
 
 ## Regenerate the publication list

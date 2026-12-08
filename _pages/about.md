@@ -2,6 +2,7 @@
 layout: about
 title: About
 permalink: /
+headline: "Incoming Assistant Professor at École Polytechnique ([LLR](https://llr.in2p3.fr/language/en/home/))" # bold line above the subtitle
 subtitle: Postdoctoral Fellow, MIT Center for Theoretical Physics – a Leinweber Institute · IAIFI Junior Investigator
 
 profile:
