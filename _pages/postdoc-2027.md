@@ -39,6 +39,8 @@ Applicants should submit:
 - A research statement describing past work and future research interests
 - The names and contact details of three academic referees
 
+Application material should be sent by email to <span style="white-space: nowrap">roger.de-belsunce "at" polytechnique.edu</span>.
+
 **Deadline January 7, 2027.**
 
 [<i class="fa-solid fa-arrow-left"></i> Back to the group page]({{ '/group/' | relative_url }})
