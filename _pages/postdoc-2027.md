@@ -25,7 +25,7 @@ nav: false
 
 Applications are invited for a postdoctoral position at the interface of theoretical and observational cosmology, with broader applications and interest in artificial intelligence.
 
-The successful candidate will work on optimally extracting information from the high-redshift Universe with large-scale structure data. Possible research directions include the development and application of higher-order estimators and moment-based networks, as well as cross-correlations with CMB lensing surveys. Particular science goals include constraining the sum of neutrino masses and primordial non-Gaussianity, among other opportunities to test fundamental physics with cosmological data.
+The successful candidate will work on optimally extracting information from the high-redshift Universe with large-scale structure and CMB data. Possible research directions include the development of field-level inference, augmenting simulations with generative deep learning, the development of higher-order estimators, and optimal compression techniques. Particular science goals include constraining the sum of neutrino masses and primordial non-Gaussianity, among other opportunities to test fundamental physics with cosmological data.
 
 École Polytechnique provides an exceptionally stimulating and interdisciplinary environment, with expertise spanning theoretical cosmology and AI. The successful candidate will also benefit from the broader Paris cosmology community, which brings together a diverse range of researchers working across theory, observations, and data science.
 
