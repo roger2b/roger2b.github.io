@@ -2,8 +2,10 @@
 layout: about
 title: About
 permalink: /
-headline: "Incoming Assistant Professor at École Polytechnique ([LLR](https://llr.in2p3.fr/language/en/home/))" # bold line above the subtitle
-subtitle: Postdoctoral Fellow, MIT Center for Theoretical Physics – a Leinweber Institute · IAIFI Junior Investigator
+headline: "Incoming Assistant Professor in Artificial Intelligence & Physics at École Polytechnique ([LLR](https://llr.in2p3.fr/language/en/home/))" # bold line above the subtitle
+subtitle: # one entry per line under the headline; Markdown links allowed
+  - "Postdoctoral Fellow, [MIT Center for Theoretical Physics – a Leinweber Institute](https://physics.mit.edu/research/labs-centers/mit-center-for-theoretical-physics-leinweber-institute/)"
+  - "Junior Investigator at the [NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)](https://iaifi.org/)"
 
 profile:
   align: right

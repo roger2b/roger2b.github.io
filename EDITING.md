@@ -18,7 +18,7 @@ bundle exec jekyll serve --livereload
 | What | File |
 |---|---|
 | Site settings, name, feature flags | `_config.yml` |
-| Home page text | `_pages/about.md` (`headline:` is the bold line under the name, `subtitle:` the line below it; the four cards live in `_layouts/about.liquid`) |
+| Home page text | `_pages/about.md` (`headline:` is the bold line under the name, `subtitle:` the lines below it, one list entry per line; the four cards live in `_layouts/about.liquid`) |
 | Group page and open positions | `_pages/group.md` (one box per open position); each box links to a full advertisement such as `_pages/postdoc-2027.md` |
 | Research highlights | `_pages/research.md`; figures in `assets/img/research/` |
 | Publications | `_bibliography/papers.bib` and `_data/citation_summary.yml` — **generated**, never hand-edit; see below |

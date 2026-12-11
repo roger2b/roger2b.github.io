@@ -15,7 +15,9 @@ layout: default
       {% if page.headline %}
         <strong>{{ page.headline | markdownify | remove: '<p>' | remove: '</p>' | strip }}</strong><br>
       {% endif %}
-      {{ page.subtitle }}
+      {% for line in page.subtitle %}
+        {{ line | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% unless forloop.last %}<br>{% endunless %}
+      {% endfor %}
     </p>
   </header>
 
