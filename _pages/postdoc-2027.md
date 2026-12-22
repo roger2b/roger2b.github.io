@@ -2,7 +2,7 @@
 layout: page
 permalink: /group/postdoc-2027/
 title: Postdoctoral Researcher in Cosmology and Artificial Intelligence
-description: École Polytechnique · Leprince-Ringuet Laboratory (LLR) · Application deadline January 7, 2027
+description: École Polytechnique · Leprince-Ringuet Laboratory (LLR) · Application deadline January 10, 2027
 keywords: postdoc position cosmology artificial intelligence École Polytechnique LLR Leprince-Ringuet large-scale structure CMB lensing neutrino mass primordial non-Gaussianity
 nav: false
 ---
@@ -41,6 +41,6 @@ Applicants should submit:
 
 Application material should be sent by email to <span style="white-space: nowrap">roger.de-belsunce "at" polytechnique.edu</span>.
 
-**Deadline January 7, 2027.**
+**Deadline January 10, 2027.**
 
 [<i class="fa-solid fa-arrow-left"></i> Back to the group page]({{ '/group/' | relative_url }})
